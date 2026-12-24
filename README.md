@@ -2,7 +2,7 @@
 
 **ReviewPulse** is a full-stack SaaS & E-commerce review analytics tool built for sellers. Buyers submit product reviews with ratings, and **Gemini AI** automatically analyzes each review using Structured JSON Output to extract sentiment, mood score (1–5), key topics, and draft polite replies for negative reviews.
 
-🔗 **Live Demo:** https://vercel.app  
+🔗 **Live Demo:** https://review-pulse-906r7tdgo-samiun-nehmaths-projects.vercel.app/  
 ⚙️ **Backend API:** https://reviewpulse-backend-zrlr.onrender.com  
 
 ---
